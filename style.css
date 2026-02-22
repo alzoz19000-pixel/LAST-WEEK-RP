@@ -1,0 +1,47 @@
+body {
+    margin: 0;
+    font-family: "Cairo", sans-serif;
+    background: #0e0e0e;
+    color: #eee;
+    line-height: 1.9;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: linear-gradient(135deg, #ff7a00, #ff1a00);
+}
+
+.logo {
+    width: 150px;
+    margin-bottom: 10px;
+}
+
+.container {
+    padding: 20px;
+}
+
+.rule {
+    background: #1a1a1a;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    border-right: 6px solid #ff7a00;
+}
+
+.rule h2 {
+    margin-top: 0;
+    color: #ff7a00;
+}
+
+.rule p {
+    white-space: pre-line;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background: #000;
+    color: #aaa;
+    font-size: 14px;
+}
